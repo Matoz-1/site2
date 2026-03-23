@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Insegurança Cibernética</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f4f4f4;
+    }
+    header {
+      background-color: #1e1e2f;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #333;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 10px;
+      text-decoration: none;
+    }
+    section {
+      padding: 20px;
+      margin: 10px;
+      background: white;
+      border-radius: 8px;
+    }
+    button {
+      padding: 10px;
+      background: #1e1e2f;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    footer {
+      text-align: center;
+      padding: 10px;
+      background: #1e1e2f;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Insegurança Cibernética</h1>
+  <p>Entenda os riscos e como se proteger</p>
+</header>
+
+<nav>
+  <a href="#o-que-e">O que é</a>
+  <a href="#riscos">Riscos</a>
+  <a href="#prevencao">Prevenção</a>
+  <a href="#solucoes">Soluções</a>
+</nav>
+
+<section id="o-que-e">
+  <h2>O que é Insegurança Cibernética?</h2>
+  <p>
+    A insegurança cibernética refere-se às vulnerabilidades e falhas em sistemas digitais.
+  </p>
+</section>
+
+<section id="riscos">
+  <h2>Principais Riscos</h2>
+  <ul>
+    <li>Roubo de dados</li>
+    <li>Vírus</li>
+    <li>Phishing</li>
+  </ul>
+</section>
+
+<section id="prevencao">
+  <h2>Como se Prevenir</h2>
+  <ul>
+    <li>Use senhas fortes</li>
+    <li>Ative 2FA</li>
+    <li>Evite links suspeitos</li>
+  </ul>
+</section>
+
+<section id="solucoes">
+  <h2>Teste de Segurança</h2>
+  <p>Clique no botão para ver uma dica:</p>
+  <button onclick="mostrarDica()">Clique aqui</button>
+  <p id="dica"></p>
+</section>
+
+<footer>
+  <p>© 2026 - Segurança Digital</p>
+</footer>
+
+<script>
+  // Mensagem ao abrir o site
+  alert("Bem-vindo! Proteja seus dados online.");
+
+  // Função do botão
+  function mostrarDica() {
+    document.getElementById("dica").innerText =
+      "Dica: Nunca use a mesma senha em vários sites!";
+  }
+</script>
+
+</body>
+</html>
